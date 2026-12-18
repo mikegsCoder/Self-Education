@@ -19,3 +19,5 @@
 - Delete documents
 - Method BulkWriteAsync
 - Files and GridFS
+
+![WeatherApp-ReactErrorBoundary](https://mikegscoder.github.io/img/Common/MongoDbStructure.jpg)
